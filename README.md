@@ -1,7 +1,7 @@
 # ForeverBots
 
 One-click bot companions: add any class and role, call, dismiss and command your bots; hired-bot realms. ForeverBotsLang, its translations, ships beside it. A World of Warcraft addon for the WoW Forever client (interface 16001), installed and
-updated by the TrinityForeverCore launcher's Addons tab.
+updated by the ForeverCoreProject launcher's Addons tab.
 
 - **Folders:** `ForeverBots`, `ForeverBotsLang`, which go in the game's `Interface/AddOns`.
 - **By:** Karrz; Remastered by Oxide (Tempritscher); the self-play guide is scoon's.
