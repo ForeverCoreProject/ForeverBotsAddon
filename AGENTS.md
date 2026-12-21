@@ -1,4 +1,4 @@
-# AGENTS.md — addon-forever-bots
+# AGENTS.md — ForeverBotsAddon
 
 Our copy of the ForeverBots addon (`ForeverBots`, `ForeverBotsLang`), forked from Karrz's bot tree (Karrz1/ForeverCore `forever-bots`,
 `src/modules/PlayerbotV2/Addon`) and packaged for the TrinityForeverCore launcher. The cross-tree agreements in
@@ -31,4 +31,4 @@ Our copy of the ForeverBots addon (`ForeverBots`, `ForeverBotsLang`), forked fro
 - `.github/workflows/ci.yml` runs `make check` on every push and PR.
 - **Releasing is a `vX.Y.Z` tag** (the first is `v0.0.0`). `release.yml` runs `make check` at the tag's version and
   publishes `ForeverBots-<version>.zip` with a `release.json` marking it as the WoW Forever (interface 16001) build. The
-  launcher's Addons tab finds it because the website lists `TrinityForeverCore/addon-forever-bots` in its `sources.json`.
+  launcher's Addons tab finds it because the website lists `TrinityForeverCore/ForeverBotsAddon` (the bots' server module is `TrinityForeverCore/ForeverBots`) in its `sources.json`.
